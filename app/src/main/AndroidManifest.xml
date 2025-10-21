@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- ✅ Firebase / Internet Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LuxeVistaResort"
+        tools:targetApi="31">
+        <activity android:name=".BrowseRoomsActivity" />
+        <activity android:name=".BrowseServicesActivity" />
+
+        <meta-data
+            android:name="com.google.firebase.database.databaseUrl"
+            android:value="https://YOUR_PROJECT_ID.firebaseio.com" />
+        <meta-data
+            android:name="com.google.firebase.analytics.application"
+            android:value="true" /> <!-- ✅ Splash/Main Launcher Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- ✅ Authentication Activities -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:label="Login" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:label="Register" /> <!-- ✅ Dashboard & Profile -->
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false"
+            android:label="Dashboard" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:label="My Profile" />
+        <activity
+            android:name=".UpdateProfileActivity"
+            android:exported="false"
+            android:label="Update Profile" /> <!-- ✅ Feature Pages -->
+        <activity
+            android:name=".RoomsActivity"
+            android:exported="false"
+            android:label="Rooms" />
+        <activity
+            android:name=".ServicesActivity"
+            android:exported="false"
+            android:label="Services" />
+        <activity android:name=".ManageProfileActivity" />
+    </application>
+
+</manifest>

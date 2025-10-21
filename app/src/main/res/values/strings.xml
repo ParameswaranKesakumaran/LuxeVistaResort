@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">LuxeVistaResort</string>
+
+    <string-array name="room_filter_options">
+        <item>All</item>
+        <item>Deluxe Room</item>
+        <item>Ocean View Suite</item>
+        <item>Family Room</item>
+        <item>Budget Room</item>
+    </string-array>
+
+    <string name="select_filter">Select Room Type</string>
+
+</resources>

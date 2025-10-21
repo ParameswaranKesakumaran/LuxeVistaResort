@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/item_bg">
+
+    <ImageView
+        android:id="@+id/imgService"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Service Image"/>
+
+    <TextView
+        android:id="@+id/txtServiceName"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Service Name"
+    android:textStyle="bold"
+    android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/txtServiceDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Service Description"
+        android:layout_marginTop="2dp"/>
+
+    <TextView
+        android:id="@+id/txtServicePrice"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Rs. 0 / session"
+    android:textStyle="bold"
+    android:layout_marginTop="2dp"/>
+
+    <Button
+        android:id="@+id/btnBookService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Book Service"
+        android:backgroundTint="#4CAF50"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp"/>
+
+
+
+    <TextView
+        android:id="@+id/txtName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Service Name" />
+
+
+
+</LinearLayout>

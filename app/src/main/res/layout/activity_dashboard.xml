@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F9FF"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏨LUXEVISTA RESORT🌅"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="#1A237E"
+            android:gravity="center"
+            android:letterSpacing="0.1"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="16dp"
+            android:shadowColor="#B0BEC5"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="6" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌴Where Luxury Meets the Ocean Breeze🌴"
+            android:textSize="16sp"
+            android:textColor="#607D8B"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_marginBottom="30dp" />
+
+
+        <Button
+            android:id="@+id/btnRooms"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="Browse Rooms"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#2196F3"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:elevation="6dp"
+            android:radius="12dp"
+            android:padding="12dp" />
+
+
+        <Button
+            android:id="@+id/btnServices"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="Book Services"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+
+        <Button
+            android:id="@+id/btnProfile"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="Update Profile"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#FFC107"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+
+
+        <!-- 🌴 Attractions -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌴 Explore Local Attractions 🌴 Special Offers 🌞"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="#2E3A59"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Discover breathtaking beaches, vibrant local markets, and captivating cultural landmarks just moments away from your stay. Indulge in unique adventures, guided tours, and hidden gems while enjoying exclusive resort deals designed to make every experience unforgettable. Explore, relax, and create timeless memories throughout your tropical getaway! 🌞"
+            android:textSize="16sp"
+            android:textColor="#607D8B"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnManageProfile"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="Manage Profile"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#FF5722"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="Logout"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#F44336"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+
+
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerDashboardAttractions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp" />
+
+        <!-- ✈️ Travel Dates Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✈️ Your Travel Dates  Stay Duration 🏖️"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="#2E3A59"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plan your perfect getaway with flexible check-in and check-out options designed to match your personal schedule. Whether you’re escaping for a romantic weekend, a family adventure, or a peaceful solo retreat, we make your travel experience simple and stress-free. Select your ideal dates, enjoy personalized recommendations, and let us handle the rest. From seamless booking to smooth arrivals, every detail is crafted for your comfort and relaxation. Make the most of your stay with unforgettable experiences, breathtaking views, and warm hospitality that turns every moment into a cherished memory. 🏖️✨"
+            android:textSize="16sp"
+            android:textColor="#607D8B"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginBottom="24dp" />
+
+
+        <TextView
+            android:id="@+id/txtTravelDates"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No upcoming trips"
+            android:textSize="16sp"
+            android:textColor="#555"
+            android:padding="8dp"
+            android:background="#E3F2FD"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 🧾 Booking History -->
+        <!-- 🧾 Booking History Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🧾 Your Booking History  Past Stays 🏨"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="#2E3A59"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Easily review all your previous reservations and experiences with us. Keep track of your favorite rooms, exclusive offers you’ve enjoyed, and special moments from each stay. Access detailed booking receipts, dates, and service records anytime — your travel memories, organized and ready to revisit!"
+            android:textSize="16sp"
+            android:textColor="#607D8B"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginBottom="24dp" />
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerBookingHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp" />
+
+        <Button
+            android:id="@+id/btnBrowseRooms"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="Browse Rooms"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#03A9F4"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+        <Button
+            android:id="@+id/btnBrowseServices"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="Browse Services"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#8BC34A"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:padding="12dp"
+            android:elevation="6dp" />
+
+
+
+
+
+    </LinearLayout>
+
+</ScrollView>
